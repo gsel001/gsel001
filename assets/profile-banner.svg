@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+  <title id="title">Gazment Selman</title>
+  <desc id="desc">Open source, local impact. A blue network of dots leads to a gold bowl.</desc>
+  <defs>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff2b5"/><stop offset="1" stop-color="#ffb75c"/></linearGradient>
+    <linearGradient id="name" x2="1" y2="0"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#b8d9ff"/></linearGradient>
+    <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: signal 1.5s ease-out 1; }
+      @keyframes signal { from {opacity: .2} to {opacity: 1} }
+    }
+    </style>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1121"/><stop offset="1" stop-color="#132443"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#356bfd" stop-opacity=".45"/><stop offset="1" stop-color="#356bfd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="route" x2="1" y2="1">
+      <stop stop-color="#65aaff"/><stop offset="1" stop-color="#9d9dff"/>
+    </linearGradient>
+    <clipPath id="panel"><rect x="1" y="1" width="958" height="328" rx="24"/></clipPath>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#a6c0fa" opacity=".18"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="960" height="330" fill="url(#night)"/>
+    <ellipse cx="792" cy="176" rx="273" ry="225" fill="url(#glow)"/>
+    <rect x="590" width="370" height="330" fill="url(#dots)"/>
+    <path d="M52 44h33" stroke="#74b1ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M52 275h856" stroke="#406088" stroke-opacity=".68"/>
+    <g font-family="Verdana, sans-serif">
+      <text x="52" y="83" fill="#9fc8ff" font-size="18" font-weight="700" letter-spacing="3">OPEN SOURCE / LOCAL IMPACT</text>
+      <text x="47" y="175" fill="url(#name)" font-size="69" font-weight="700" letter-spacing="-3">Gazment Selman</text>
+      <text x="52" y="224" fill="#cad9f3" font-size="29">Founder of One Meal Forward</text>
+    </g>
+    <g font-family="monospace" font-size="17" letter-spacing="2">
+      <text x="52" y="305" fill="#a9c4e7">GSEL001</text>
+      <text x="908" y="305" text-anchor="end" fill="#ffde90">SDG 02 / ZERO HUNGER</text>
+    </g>
+    <g fill="none" stroke="#709de4" opacity=".36">
+      <circle cx="795" cy="150" r="102"/><circle cx="795" cy="150" r="74"/>
+      <path d="M686 150h218M795 43v214" stroke-dasharray="3 6"/>
+    </g>
+    <path d="M651 217h56l40-55m-96-71h53l43 51m140 72h-45l-16-20m49-106h-37l-11 16"
+          fill="none" stroke="url(#route)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#9cc7ff">
+      <circle cx="651" cy="91" r="5"/><circle cx="651" cy="217" r="5"/>
+      <circle cx="887" cy="214" r="4"/><circle cx="875" cy="88" r="4"/>
+      <circle cx="795" cy="48" r="4"/>
+    </g>
+    <circle cx="795" cy="150" r="116" fill="none" stroke="#609aff" stroke-opacity=".36" stroke-dasharray="1 9"/>
+    <path d="M912 46v16m-8-8h16M694 242v12m-6-6h12M913 239v12m-6-6h12" stroke="#b5ccff" opacity=".62"/>
+    <circle cx="795" cy="150" r="59" fill="#172949" stroke="#6e9beb" stroke-width="1.5"/>
+    <g class="signal" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M758 151h74c-2 19-17 32-37 32s-35-13-37-32Zm20 42h34"/>
+      <path d="M778 137c-12-12 10-14 0-26m17 26c-12-12 10-14 0-26m17 26c-12-12 10-14 0-26" opacity=".9"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="328" rx="24" fill="none" stroke="#5277ad" stroke-width="2"/>
+</svg>

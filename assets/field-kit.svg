@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="t d">
+<title id="t">One Meal Forward field kit</title><desc id="d">Three tools: Playwright browser testing, GitHub Actions automation, and a no-code review guide.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#10192c"/><stop offset="1" stop-color="#08101f"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="266" rx="21" fill="url(#b)" stroke="#4c6b9c" stroke-width="2"/>
+<g font-family="Verdana, sans-serif">
+<text x="31" y="40" fill="#a4c7ff" font-size="17" font-weight="700" letter-spacing="3">ONE MEAL FORWARD / FIELD KIT</text>
+<g transform="translate(31 65)">
+ <rect width="284" height="173" rx="16" fill="#15263c" stroke="#3f688c"/>
+ <path d="M20 24h43v30H20zM20 32h43M30 45l8 8 15-17" stroke="#78d6ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <text x="20" y="99" fill="#eef7ff" font-size="27" font-weight="700">Playwright</text><text x="20" y="131" fill="#b6cbe4" font-size="17">Test what visitors see</text>
+ <text x="20" y="154" fill="#81ddfa" font-size="14" font-weight="700">01 / BROWSER TESTS</text>
+</g>
+<g transform="translate(338 65)">
+ <rect width="284" height="173" rx="16" fill="#19233c" stroke="#63648c"/>
+ <path d="M26 25h15m0 0v25m0-25h15M41 50h15" stroke="#c0a5ff" stroke-width="2.8" fill="none"/>
+ <g fill="#111a2d" stroke="#c0a5ff" stroke-width="2.6"><circle cx="24" cy="25" r="5"/><circle cx="59" cy="25" r="5"/><circle cx="59" cy="50" r="5"/></g>
+ <text x="20" y="99" fill="#eef2ff" font-size="25" font-weight="700">GitHub Actions</text><text x="20" y="131" fill="#c2cce7" font-size="17">Check changes before merge</text>
+ <text x="20" y="154" fill="#c6b3ff" font-size="14" font-weight="700">02 / AUTOMATION</text>
+</g>
+<g transform="translate(645 65)">
+ <rect width="284" height="173" rx="16" fill="#2a262c" stroke="#817054"/>
+ <path d="M23 23h30v34H23zM30 32h15M30 40h15M30 48h10" stroke="#ffdf91" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="20" y="99" fill="#fff5e3" font-size="25" font-weight="700">No-code review</text><text x="20" y="131" fill="#e2d6c3" font-size="17">Try the first-contribution guide</text>
+ <text x="20" y="154" fill="#ffdf91" font-size="14" font-weight="700">03 / FIELD TEST</text>
+</g>
+</g>
+</svg>
