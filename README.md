@@ -2,7 +2,7 @@
 
 [![Gazment Selman, founder of One Meal Forward. Open source, local impact.](assets/profile-banner.svg)](https://gsel001.github.io/one-meal-forward/)
 
-I’m **Gazment Selman**, founder of **One Meal Forward**, an open-source volunteer project for food pantries. We’re building tools to make pantry information easier to find and keep up to date.
+I’m **Gazment Selman**, founder of **One Meal Forward**, an open-source volunteer project focused on food access. We’re building tools to help people find food and help local organizations keep that information up to date.
 
 <a href="https://orcid.org/0009-0009-4604-9188" rel="me noopener noreferrer"><img src="assets/orcid_16x16.png" width="16" height="16" alt="ORCID iD icon"> https://orcid.org/0009-0009-4604-9188</a>
 
