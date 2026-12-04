@@ -8,7 +8,7 @@ I’m **Gazment Selman**, founder of **One Meal Forward**, an open-source volunt
 
 A wrong link or a hard-to-read page can make finding food harder than it needs to be. We talk with pantry teams before deciding what to build, then look for one useful thing volunteers can tackle.
 
-[Visit One Meal Forward](https://gsel001.github.io/one-meal-forward/) · [Explore the source code](https://github.com/gsel001/one-meal-forward) · [Try a first contribution](https://github.com/gsel001/one-meal-forward/issues/10)
+[Visit One Meal Forward](https://gsel001.github.io/one-meal-forward/) · [Explore the source code](https://github.com/gsel001/one-meal-forward) · [Try a keyboard-only walkthrough](https://github.com/gsel001/one-meal-forward/issues/24)
 
 ## Tools I use to make it work
 
@@ -16,6 +16,6 @@ A wrong link or a hard-to-read page can make finding food harder than it needs t
 
 - **[Playwright browser tests](https://github.com/gsel001/one-meal-forward/blob/main/playwright.config.js)** check how the site behaves in a browser.
 - **[GitHub Actions](https://github.com/gsel001/one-meal-forward/actions)** runs automated checks for the project.
-- **[No-code review guide](https://github.com/gsel001/one-meal-forward/blob/main/docs/first-contribution.md)** shows how to try a small task and leave useful feedback without opening a pull request.
+- **[No-code keyboard walkthrough](https://github.com/gsel001/one-meal-forward/issues/24)** shows how to test the contribution path using only a keyboard and report what you found in one comment.
 
 > **Start with one useful thing.** Try the guide, flag confusing directions, or tell us what didn’t work on your phone. A short note about what you tried is enough to get started.
