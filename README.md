@@ -10,7 +10,7 @@ I’m **Gazment Selman**, founder of **One Meal Forward**, an open-source volunt
 
 **SDG 2: Zero Hunger.** Free, open-source volunteer collaboration: meaningful tasks for writers, translators, researchers, designers, and developers.
 
-A wrong link or a hard-to-read page can make finding food harder than it needs to be. We talk with pantry teams before deciding what to build, then look for one useful thing volunteers can tackle.
+A wrong link or a hard-to-read page can make finding food harder than it needs to be. We talk with food relief organizations before deciding what to build, then look for one useful thing volunteers can tackle.
 
 [Visit One Meal Forward](https://gsel001.github.io/one-meal-forward/) · [Explore the source code](https://github.com/gsel001/one-meal-forward) · [Try a keyboard-only walkthrough](https://github.com/gsel001/one-meal-forward/issues/24)
 
