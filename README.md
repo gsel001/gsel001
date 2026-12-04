@@ -4,6 +4,8 @@
 
 I’m **Gazment Selman**, founder of **One Meal Forward**, an open-source volunteer project for food pantries. We’re building tools to make pantry information easier to find and keep up to date.
 
+[![ORCID iD 0009-0009-4604-9188](assets/orcid-link.svg)](https://orcid.org/0009-0009-4604-9188)
+
 ## One Meal Forward
 
 A wrong link or a hard-to-read page can make finding food harder than it needs to be. We talk with pantry teams before deciding what to build, then look for one useful thing volunteers can tackle.
