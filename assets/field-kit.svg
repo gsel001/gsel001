@@ -20,7 +20,7 @@
 <g transform="translate(645 65)">
  <rect width="284" height="173" rx="16" fill="#2a262c" stroke="#817054"/>
  <path d="M23 23h30v34H23zM30 32h15M30 40h15M30 48h10" stroke="#ffdf91" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
- <text x="20" y="99" fill="#fff5e3" font-size="25" font-weight="700">No-code review</text><text x="20" y="131" fill="#e2d6c3" font-size="17">Try the first-contribution guide</text>
+ <text x="20" y="99" fill="#fff5e3" font-size="25" font-weight="700">No-code review</text><text x="20" y="131" fill="#e2d6c3" font-size="17">Try the starter guide</text>
  <text x="20" y="154" fill="#ffdf91" font-size="14" font-weight="700">03 / FIELD TEST</text>
 </g>
 </g>
