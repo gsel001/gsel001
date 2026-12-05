@@ -1,6 +1,6 @@
 # Gazment Selman
 
-[![Gazment Selman, founder of One Meal Forward. Open source, local impact.](assets/profile-banner.svg)](https://gsel001.github.io/one-meal-forward/)
+[![Gazment Selman, founder of One Meal Forward. Open source, local impact.](assets/profile-banner.svg)](https://onemealforward.dev/)
 
 I’m **Gazment Selman**, founder of **One Meal Forward**, an open-source volunteer project focused on the fight against hunger. We support food relief organizations in whatever ways we can, starting with what they tell us would help.
 
@@ -12,7 +12,7 @@ I’m **Gazment Selman**, founder of **One Meal Forward**, an open-source volunt
 
 A wrong link or a hard-to-read page can make finding food harder than it needs to be. We volunteer with food relief organizations where we can, and we listen first so we build what’s useful.
 
-[Visit One Meal Forward](https://gsel001.github.io/one-meal-forward/) · [Explore the source code](https://github.com/gsel001/one-meal-forward) · [Try a keyboard-only walkthrough](https://github.com/gsel001/one-meal-forward/issues/24)
+[Visit One Meal Forward](https://onemealforward.dev/) · [Explore the source code](https://github.com/gsel001/one-meal-forward) · [Try a keyboard-only walkthrough](https://github.com/gsel001/one-meal-forward/issues/24)
 
 ## Tools I use to make it work
 
