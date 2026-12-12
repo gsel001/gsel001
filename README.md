@@ -63,6 +63,6 @@ I’m still working on the return trip. If you’ve cracked it, please reply yes
 
 ## Collaborate / Connect
 
-[First contribution guide](https://github.com/onemealforward/omf/blob/main/docs/first-contribution.md) · [My one-meal-forward fork](https://github.com/gsel001/one-meal-forward) · [LinkedIn](https://www.linkedin.com/in/gazment/) · [ORCID](https://orcid.org/0009-0009-4604-9188)
+[First contribution guide](https://github.com/onemealforward/omf/blob/main/docs/first-contribution.md) · [One Meal Forward on GitHub](https://github.com/onemealforward/omf) · [LinkedIn](https://www.linkedin.com/in/gazment/) · [ORCID](https://orcid.org/0009-0009-4604-9188)
 
 <!-- [TODO] Add a public email and personal site if desired. -->
