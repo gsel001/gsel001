@@ -1,48 +1,68 @@
-# Gazment Selman
+![Gazment Selman · Detroit, MI · A ferry crosses the Detroit River as the skyline lights up at dusk.](./assets/detroit.gif)
 
-**Field Notes After Dark**
+I’m **Gazment Selman**, a Detroit developer building open-source tools with Python and JavaScript. I founded [One Meal Forward](https://github.com/onemealforward/omf) to help volunteers find hunger-relief projects that fit their skills and time.
 
-**Make it easier to use. Leave it harder to break.**
+## One Meal Forward · Pick a ticket
 
-I build and test open-source software, including whether contributors can reach and open instructions using only a keyboard.
+Each ticket takes you straight to a task. [See all beginner tasks](https://github.com/onemealforward/omf/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
-## Field note 01 · One Meal Forward
+[![Write a walkthrough](./assets/write.gif)](https://github.com/onemealforward/omf/issues/1) [![Translate into Spanish](./assets/translate.gif)](https://github.com/onemealforward/omf/issues/2) [![Research Detroit volunteer channels](./assets/research.gif)](https://github.com/onemealforward/omf/issues/6) [![Design a printable handout](./assets/design.gif)](https://github.com/onemealforward/omf/issues/14) [![Code search tests](./assets/code.gif)](https://github.com/onemealforward/omf/issues/17) [![Test keyboard navigation](./assets/test.gif)](https://github.com/onemealforward/omf/issues/24)
 
-**Better tools for the people fighting hunger.** We build accessible tools for food-relief teams. This is a volunteer-led, open-source organization. I founded One Meal Forward.
+**Try ticket 06 without a mouse.** [Open the board](https://onemealforward.dev/) and use `Tab` and `Enter` to find a task and open its guide. Can you tell where you are at every step?
 
-### Help test keyboard navigation
+<details>
+<summary>Share your keyboard test results</summary>
 
-**[Try the One Meal Forward keyboard-only test](https://github.com/onemealforward/omf/issues/24)**. This is a volunteer contributor task, not a food assistance request. Use only your keyboard to find a task and its contribution guide. As you press Tab, can you tell which link has focus? Look for an outline or another visible change. No coding needed. If you want to share what happened, note your browser and the first step where you got stuck. Posting on GitHub requires sign-in.
+[Comment on issue 24](https://github.com/onemealforward/omf/issues/24) with your browser, the last control you saw highlighted and what happened when you pressed Tab. If it worked, tell us which guide you reached. No code required.
 
-Project links: [Visit the site](https://onemealforward.dev/) · [See the code](https://github.com/onemealforward/omf)
+</details>
 
-<img src="./assets/way-forward.gif" width="1000" alt="">
+## Open-source contributions
 
-<img src="./assets/field-notes.gif" width="1000" alt="">
+[![11 public pull requests merged across four repositories outside my account from January 1 through December 11, 2026. One Meal Forward 6, LAS Recomp 2, Up For Grabs 2, FreeSnitch 1.](./assets/merges.gif)](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-11&type=pullrequests)
 
-## Field notes 02–03 · Fixes you can inspect
+[Explore my 11 merged PRs](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-11&type=pullrequests) · Public repositories outside my account, Jan 1 – Dec 11, 2026
 
-The flagship is an invitation to test. The two entries below show what happened when we tested past assumptions and left a fix behind.
+| Project | What It Does | Stack |
+| --- | --- | --- |
+| [Up For Grabs](https://github.com/up-for-grabs/up-for-grabs.net) | Lists starter tasks. [Added One Meal Forward](https://github.com/up-for-grabs/up-for-grabs.net/pull/6455). | YAML |
+| [FreeSnitch](https://github.com/gsel001/freesnitch) | Mac firewall. [Fixed a DNS restart race](https://github.com/isaaclins/freesnitch/pull/818). | Swift |
+| [LAS Recomp](https://github.com/gsel001/LASRecomp) | Desktop game port. [Added a macOS launch check](https://github.com/peiikai/LASRecomp/pull/420). | C, Python |
+| [Cboard](https://github.com/gsel001/cboard) | Picture-to-speech board. [Proposed voice clips](https://github.com/cboard-org/cboard/pull/2431). | JavaScript |
+| [Open Food Network](https://github.com/gsel001/openfoodnetwork) | Local food marketplace. [Proposed form error fix](https://github.com/openfoodfoundation/openfoodnetwork/pull/15051). | Ruby |
 
-### FreeSnitch · DNS restart
+<details>
+<summary>A Mac app builds successfully. What could still stop it from launching?</summary>
 
-My patch makes FreeSnitch wait for the old DNS listeners to stop before it tries to bind again. [FreeSnitch PR #818](https://github.com/isaaclins/freesnitch/pull/818) · **Merged upstream**
+A library can be missing from the finished app even when the build machine has it. My [LAS Recomp check](https://github.com/peiikai/LASRecomp/pull/420) runs the packaged executable in CI and checks its startup message and exit status. It stops before the interface loads.
 
-<img src="./assets/freesnitch.gif" width="1000" alt="">
+</details>
 
-### LAS Recomp · macOS executable loading
+## Core Stack
 
-I added a CI check that runs the bundled macOS executable and fails if a required library can’t load. It doesn’t test the GUI or gameplay. [LAS Recomp PR #420](https://github.com/peiikai/LASRecomp/pull/420) · **Merged upstream**
+![Detroit elevated train carrying the languages and tools listed below.](./assets/train.gif)
 
-<img src="./assets/profile-diff.gif" width="1000" alt="">
+- **Languages** — Python, JavaScript, Swift
+- **Frameworks and tools** — [Node.js, Playwright and axe-core](https://github.com/onemealforward/omf/blob/main/package.json) · [React and Jest](https://github.com/cboard-org/cboard/pull/2431/files) · [GitHub Actions, Homebrew, Make and Ninja](https://github.com/peiikai/LASRecomp/pull/420/files)
+- **Focus areas** — Food access (UN SDG 2), keyboard accessibility, regression testing
 
-## How I work
+## A message to the future
 
-**Reproduce the problem → fix it → leave a test behind.**
+![A pixel envelope travels from a GitHub README along a Git branch. The terminal reads “You are the future.”](./assets/terminal.gif)
 
-For example, the LAS Recomp check runs the built executable rather than stopping at compilation.
+<details>
+<summary>Open your message</summary>
 
-### Elsewhere
+**Dear future,**
 
-[LinkedIn](https://www.linkedin.com/in/gazment/) · [ORCID](https://orcid.org/0009-0009-4604-9188)
+I figured out how to send a message forward in time. I put it in a README and waited for you to open it.
 
+I’m still working on the return trip. If you’ve cracked it, please reply yesterday.
+
+</details>
+
+## Collaborate / Connect
+
+[First contribution guide](https://github.com/onemealforward/omf/blob/main/docs/first-contribution.md) · [My one-meal-forward fork](https://github.com/gsel001/one-meal-forward) · [LinkedIn](https://www.linkedin.com/in/gazment/) · [ORCID](https://orcid.org/0009-0009-4604-9188)
+
+<!-- [TODO] Add a public email and personal site if desired. -->
