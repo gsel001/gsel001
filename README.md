@@ -1,6 +1,6 @@
 ![Gazment Selman · Detroit, MI · A ferry crosses the Detroit River as the skyline lights up at dusk.](./assets/detroit.gif)
 
-I’m **Gazment Selman**, a Detroit developer building open-source tools with Python and JavaScript. I founded [One Meal Forward](https://github.com/onemealforward/omf) to help volunteers find hunger-relief projects that fit their skills and time.
+I’m **Gazment Selman**, a Detroit developer building open-source tools with Python and JavaScript. I founded [One Meal Forward](https://github.com/onemealforward/omf) to build better tools for the people fighting hunger.
 
 ## One Meal Forward · Pick a ticket
 
