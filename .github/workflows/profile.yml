@@ -1,0 +1,56 @@
+name: Refresh public profile
+on:
+  schedule:
+    - cron: '17 6 * * *'
+      timezone: America/Detroit
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'gsel001/gsel001' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Install pinned image renderer and run offline checks
+        run: |
+          /usr/bin/python3.12 -m venv "$RUNNER_TEMP/profile"
+          "$RUNNER_TEMP/profile/bin/python" -m pip install --only-binary=:all: --require-hashes --no-deps -r scripts/requirements.txt
+          "$RUNNER_TEMP/profile/bin/python" -m unittest discover -s scripts -v
+      - name: Check public PRs and ticket availability
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: "$RUNNER_TEMP/profile/bin/python scripts/refresh.py"
+      - name: Publish changes only
+        run: |
+          set -euo pipefail
+          git status --short --branch
+          git remote -v
+          test "$(git branch --show-current)" = main
+          test "$(git remote get-url --push origin)" = "https://github.com/$GITHUB_REPOSITORY" || test "$(git remote get-url --push origin)" = "https://github.com/$GITHUB_REPOSITORY.git"
+          git diff --check
+          if git diff --quiet -- README.md assets/merges.gif; then
+            echo "Profile is current. No commit needed."
+            exit 0
+          fi
+          git add -- README.md assets/merges.gif
+          name='github-actions[bot]'
+          email='41898282+github-actions[bot]@users.noreply.github.com'
+          git config --local user.name "$name"
+          git config --local user.email "$email"
+          for key in user.name user.email; do
+            test "$(git config --show-scope --get "$key" | cut -f1)" = local
+          done
+          for ident in GIT_AUTHOR_IDENT GIT_COMMITTER_IDENT; do
+            [[ "$(git var "$ident")" == "$name <$email> "* ]]
+          done
+          git commit -m "Refresh public contributions and volunteer tickets" -- README.md assets/merges.gif
+          test "$(git log -1 --format='%an <%ae> %cn <%ce>')" = "$name <$email> $name <$email>"
+          git push origin HEAD:refs/heads/main

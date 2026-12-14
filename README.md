@@ -4,6 +4,8 @@ I’m **Gazment Selman**, a Detroit developer building open-source tools with Py
 
 ## One Meal Forward · Pick a ticket
 
+<!-- tickets:start -->
+
 Each ticket takes you straight to a task. [See all beginner tasks](https://github.com/onemealforward/omf/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
 [![Write a walkthrough](./assets/write.gif)](https://github.com/onemealforward/omf/issues/1) [![Translate into Spanish](./assets/translate.gif)](https://github.com/onemealforward/omf/issues/2) [![Research Detroit volunteer channels](./assets/research.gif)](https://github.com/onemealforward/omf/issues/6) [![Design a printable handout](./assets/design.gif)](https://github.com/onemealforward/omf/issues/14) [![Code search tests](./assets/code.gif)](https://github.com/onemealforward/omf/issues/17) [![Test keyboard navigation](./assets/test.gif)](https://github.com/onemealforward/omf/issues/24)
@@ -17,11 +19,17 @@ Each ticket takes you straight to a task. [See all beginner tasks](https://githu
 
 </details>
 
+<!-- tickets:end -->
+
 ## Open-source contributions
+
+<!-- merged:start -->
 
 [![11 public pull requests merged across four repositories outside my account from January 1 through December 11, 2026. One Meal Forward 6, LAS Recomp 2, Up For Grabs 2, FreeSnitch 1.](./assets/merges.gif)](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-11&type=pullrequests)
 
 [Explore my 11 merged PRs](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-11&type=pullrequests) · Public repositories outside my account, Jan 1 – Dec 11, 2026
+
+<!-- merged:end -->
 
 | Project | What It Does | Stack |
 | --- | --- | --- |
