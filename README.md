@@ -25,9 +25,9 @@ Each ticket takes you straight to a task. [See all beginner tasks](https://githu
 
 <!-- merged:start -->
 
-[![12 merged PRs across 4 public repositories. isaaclins/freesnitch (1), onemealforward/omf (7), peiikai/LASRecomp (2), up-for-grabs/up-for-grabs.net (2).](./assets/merges.gif)](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-12&type=pullrequests)
+[![16 merged PRs across 6 public repositories. isaaclins/freesnitch (1), onemealforward/omf (9), openemr/openemr (1), openfoodfoundation/openfoodnetwork (1), peiikai/LASRecomp (2), up-for-grabs/up-for-grabs.net (2).](./assets/merges.gif)](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-14&type=pullrequests)
 
-[Explore my 12 merged PRs](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-12&type=pullrequests) · Public repositories outside my account since Jan 1, 2026 · Latest merge 2026-12-12
+[Explore my 16 merged PRs](https://github.com/search?q=author%3Agsel001+is%3Apr+is%3Amerged+is%3Apublic+-user%3Agsel001+merged%3A2026-01-01..2026-12-14&type=pullrequests) · Public repositories outside my account since Jan 1, 2026 · Latest merge 2026-12-14
 
 <!-- merged:end -->
 
