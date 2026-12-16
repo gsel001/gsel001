@@ -8,16 +8,7 @@ I’m **Gazment Selman**, a Detroit developer building open-source tools with Py
 
 Each ticket takes you straight to a task. [See all beginner tasks](https://github.com/onemealforward/omf/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
-[![Write a walkthrough](./assets/write.gif)](https://github.com/onemealforward/omf/issues/1) [![Translate into Spanish](./assets/translate.gif)](https://github.com/onemealforward/omf/issues/2) [![Research Detroit volunteer channels](./assets/research.gif)](https://github.com/onemealforward/omf/issues/6) [![Design a printable handout](./assets/design.gif)](https://github.com/onemealforward/omf/issues/14) [![Code search tests](./assets/code.gif)](https://github.com/onemealforward/omf/issues/17) [![Test keyboard navigation](./assets/test.gif)](https://github.com/onemealforward/omf/issues/24)
-
-**Try ticket 06 without a mouse.** [Open the board](https://onemealforward.dev/) and use `Tab` and `Enter` to find a task and open its guide. Can you tell where you are at every step?
-
-<details>
-<summary>Share your keyboard test results</summary>
-
-[Comment on issue 24](https://github.com/onemealforward/omf/issues/24) with your browser, the last control you saw highlighted and what happened when you pressed Tab. If it worked, tell us which guide you reached. No code required.
-
-</details>
+[![Write a walkthrough](./assets/write.gif)](https://github.com/onemealforward/omf/issues/1) [![Translate into Spanish](./assets/translate.gif)](https://github.com/onemealforward/omf/issues/2) [![Research Detroit volunteer channels](./assets/research.gif)](https://github.com/onemealforward/omf/issues/6) [![Design a printable handout](./assets/design.gif)](https://github.com/onemealforward/omf/issues/14) [![Code search tests](./assets/code.gif)](https://github.com/onemealforward/omf/issues/17)
 
 <!-- tickets:end -->
 
